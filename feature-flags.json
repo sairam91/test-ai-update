@@ -1,0 +1,24 @@
+{
+  "flags": {
+    "darkMode": true,
+    "newDashboard": false,
+    "betaOnboarding": true,
+    "multiCurrencySupport": false,
+    "advancedSearch": true,
+    "exportToCsv": true,
+    "socialLogin": false,
+    "twoFactorAuth": true,
+    "inAppNotifications": true,
+    "aiRecommendations": false,
+    "lazyLoadImages": true,
+    "newCheckoutFlow": false,
+    "analyticsV2": true,
+    "userRoles": true,
+    "webhookSupport": false,
+    "mobileAppBanner": true,
+    "experimentalEditor": false,
+    "bulkActions": true,
+    "autoSave": true,
+    "maintenanceMode": false
+  }
+}
