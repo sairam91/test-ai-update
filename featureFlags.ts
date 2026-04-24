@@ -16,7 +16,6 @@ function getDisabledFlags(): FlagName[] {
 }
 
 // Example usage
-console.log("Dark mode enabled:", isEnabled("darkMode"));
 console.log("Maintenance mode:", isEnabled("maintenanceMode"));
 console.log("Enabled flags:", getEnabledFlags());
 console.log("Disabled flags:", getDisabledFlags());
