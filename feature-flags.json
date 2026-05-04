@@ -19,6 +19,7 @@
     "experimentalEditor": false,
     "bulkActions": true,
     "autoSave": true,
-    "maintenanceMode": false
+    "maintenanceMode": false,
+    "setLightModeOn": true
   }
 }
